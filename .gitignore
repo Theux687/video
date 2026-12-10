@@ -8,5 +8,4 @@ npm_install.log
 *.mp4
 .last_plan.json
 .render_log.txt
-.cache_tts/
 
