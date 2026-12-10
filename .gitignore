@@ -1,0 +1,12 @@
+node_modules/
+.tmp_render/
+.render.lock
+.preview_*.png
+npm_install.log
+
+# videos prontos, previas e arquivos de depuracao
+*.mp4
+.last_plan.json
+.render_log.txt
+.cache_tts/
+
